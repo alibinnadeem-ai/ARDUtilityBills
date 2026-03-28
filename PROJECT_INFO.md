@@ -1,8 +1,8 @@
-# Grand City Management Dashboard - Project Information
+# ARD Utility Bills Dashboard - Project Information
 
 ## 📋 Project Overview
 
-**Name:** Grand City Management System  
+**Name:** ARD Utility Bills Dashboard  
 **Version:** 2.0.0  
 **Type:** Building Management Dashboard  
 **Technology:** React + Vite + Tailwind CSS  

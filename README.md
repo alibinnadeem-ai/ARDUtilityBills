@@ -1,4 +1,4 @@
-# Grand City Management System
+# ARD Utility Bills Dashboard
 
 A comprehensive building management dashboard for managing bills, owners, rent, and maintenance across multiple properties with Neon PostgreSQL database and Vercel serverless API.
 

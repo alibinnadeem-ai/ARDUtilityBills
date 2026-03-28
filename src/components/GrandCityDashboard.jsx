@@ -483,8 +483,8 @@ const GrandCityManagementComplete = () => {
                 <Building2 className="w-6 h-6" />
               </div>
               <div>
-                <h1 className="text-xl md:text-2xl font-bold">Grand City Dashboard</h1>
-                <p className="text-white/60 text-sm">Building Management System v2.0</p>
+                <h1 className="text-xl md:text-2xl font-bold">ARD Utility Bills Dashboard</h1>
+                <p className="text-white/60 text-sm">ARD Utility Bills System v2.0</p>
               </div>
             </div>
             <div className="flex gap-2">
@@ -1797,8 +1797,8 @@ const GrandCityManagementComplete = () => {
 
         {/* Footer */}
         <div className="mt-8 text-center text-white/50 text-sm">
-          <p>Grand City Dashboard v2.0 | Connected to Neon PostgreSQL Database</p>
-          <p className="mt-1">For support, contact: ali@grandcity.pk</p>
+          <p>ARD Utility Bills Dashboard v2.0 | Connected to Neon PostgreSQL Database</p>
+          <p className="mt-1">For support, contact: contact@ard.pk</p>
         </div>
       </div>
     </div>
